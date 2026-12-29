@@ -1,0 +1,10 @@
+# Append this entry to the END of the `community:` list in
+# https://github.com/kunchenguid/axi/blob/main/catalog.yaml
+# (keep indentation: two spaces before the dash, matching sibling entries;
+#  the list is chronological, not alphabetical)
+
+  - name: meta-ads-axi
+    url: https://github.com/brycehamrick/meta-ads-axi
+    author: brycehamrick
+    domain: Meta Ads / Paid Social Marketing
+    description: "AXI-compliant wrapper for the official Meta Ads CLI - manage ad accounts, campaigns, ad sets, ads, creatives, insights, datasets (pixels), catalogs, product feeds/items/sets, guidance, pages, and studies with collision-safe META_ADS_* env mapping, --confirm mutation gates, and token-efficient TOON output."

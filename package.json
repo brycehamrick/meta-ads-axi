@@ -1,0 +1,57 @@
+{
+  "name": "meta-ads-axi",
+  "version": "0.1.0",
+  "description": "AXI-compliant CLI wrapper for the official Meta Ads CLI - manage ad accounts, campaigns, ad sets, ads, creatives, insights, datasets, catalogs, product feeds/items/sets, guidance, pages, and studies with META_ADS_* env mapping and token-efficient TOON output.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Bryce Hamrick",
+  "keywords": [
+    "axi",
+    "meta",
+    "meta-ads",
+    "facebook-ads",
+    "marketing-api",
+    "meta-ads-cli",
+    "cli",
+    "agent",
+    "toon"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brycehamrick/meta-ads-axi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brycehamrick/meta-ads-axi/issues"
+  },
+  "homepage": "https://github.com/brycehamrick/meta-ads-axi#readme",
+  "bin": {
+    "meta-ads-axi": "bin/meta-ads-axi.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "pretest": "npm run build",
+    "test": "vitest run",
+    "skill:check": "node scripts/check-skill.mjs",
+    "prepublishOnly": "npm run typecheck && npm test && npm run skill:check && npm run build"
+  },
+  "dependencies": {
+    "axi-sdk-js": "^0.1.11"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "yaml": "^2.7.0"
+  }
+}
